@@ -299,3 +299,5 @@ jobs:
             bin/targets/airoha/an7581/sha256sums-*
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+# mirror repo: re-register workflow
